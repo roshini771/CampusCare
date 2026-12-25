@@ -1,0 +1,9 @@
+backend/target/
+backend/.idea/
+backend/.vscode/
+backend/*.log
+.env
+.env.*
+!.env.example
+application-local.properties
+backend/src/main/resources/application.properties

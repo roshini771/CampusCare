@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusCare - Add Student</title>
+
+    <link rel="stylesheet" href="css/add-student.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">C</div>
+                <h2>CampusCare</h2>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav>
+                <a href="dashboard.html">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="add-student.html" class="active">
+                    <span>＋</span> Add Student
+                </a>
+
+                <a href="edit-student.html">
+                    <span>✎</span> Edit Student
+                </a>
+
+                <a href="dashboard.html#students">
+                    <span>♙</span> Student Records
+                </a>
+
+                <a href="dashboard.html#classes">
+                    <span>▤</span> Departments
+                </a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="login.html">
+                    <span>↪</span> Logout
+                </a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- HEADER -->
+
+            <header class="topbar">
+
+                <div>
+                    <h2>Add New Student</h2>
+                    <p>Register a new college student in CampusCare.</p>
+                </div>
+
+                <div class="admin-profile">
+                    <div class="admin-icon">A</div>
+
+                    <div>
+                        <h4>Administrator</h4>
+                        <p>Admin</p>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- FORM CONTAINER -->
+
+            <section class="form-container">
+
+                <div class="form-heading">
+                    <h2>Student Information</h2>
+                    <p>Please fill in the student details below.</p>
+                </div>
+
+
+                <form id="studentForm">
+
+                    <!-- PERSONAL INFORMATION -->
+
+                    <div class="section-title">
+                        Personal Information
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="input-group">
+                            <label for="studentName">Full Name *</label>
+
+                            <input type="text"
+                                id="studentName"
+                                placeholder="Enter full name"
+                                required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="email">Email Address *</label>
+
+                            <input type="email"
+                                id="email"
+                                placeholder="student@example.com"
+                                required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="phone">Phone Number *</label>
+
+                            <input type="tel"
+                                id="phone"
+                                placeholder="Enter 10-digit phone number"
+                                pattern="[0-9]{10}"
+                                required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="rollNumber">Roll Number *</label>
+
+                            <input type="number"
+                                id="rollNumber"
+                                placeholder="Enter roll number"
+                                min="1"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <!-- ACADEMIC INFORMATION -->
+
+                    <div class="section-title">
+                        Academic Information
+                    </div>
+
+                    <div class="form-grid">
+
+                        <div class="input-group">
+                            <label for="department">Department *</label>
+
+                            <select id="department" required>
+                                <option value="">Select Department</option>
+                                <option value="IT">Information Technology</option>
+                                <option value="CSE">Computer Science Engineering</option>
+                                <option value="ECE">Electronics and Communication</option>
+                                <option value="EEE">Electrical and Electronics</option>
+                                <option value="MECH">Mechanical Engineering</option>
+                                <option value="CIVIL">Civil Engineering</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="year">Academic Year *</label>
+
+                            <select id="year" required>
+                                <option value="">Select Year</option>
+                                <option value="1">First Year</option>
+                                <option value="2">Second Year</option>
+                                <option value="3">Third Year</option>
+                                <option value="4">Fourth Year</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="marks">Marks *</label>
+
+                            <input type="number"
+                                id="marks"
+                                placeholder="Enter marks"
+                                min="0"
+                                max="100"
+                                step="0.01"
+                                required>
+                        </div>
+
+                    </div>
+
+
+                    <!-- BUTTONS -->
+
+                    <div class="form-buttons">
+
+                        <a href="dashboard.html" class="cancel-button">
+                            Cancel
+                        </a>
+
+                        <button type="submit" class="save-button">
+                            Add Student
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer>
+                © 2026 CampusCare | College Student Management System
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+

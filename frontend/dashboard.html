@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusCare | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">C</div>
+                <h2>CampusCare</h2>
+            </div>
+
+            <p class="menu-title">MAIN MENU</p>
+
+            <nav>
+
+                <a href="dashboard.html" class="active">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="add-student.html">
+                    <span>＋</span> Add Student
+                </a>
+
+                <a href="edit-student.html">
+                    <span>✎</span> Edit Student
+                </a>
+
+                <a href="#students">
+                    <span>♙</span> Student Records
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="#" id="logoutButton">
+                    <span>↪</span> Logout
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- TOP HEADER -->
+
+            <header class="topbar">
+
+                <div>
+                    <h2>Dashboard</h2>
+                    <p>Welcome back, Admin!</p>
+                </div>
+
+                <div class="admin-profile">
+
+                    <div class="admin-icon">A</div>
+
+                    <div>
+                        <h4>Administrator</h4>
+                        <p>Admin</p>
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- WELCOME SECTION -->
+
+            <section class="welcome-section">
+
+                <div>
+                    <h1>Welcome to CampusCare!</h1>
+
+                    <p>
+                        Manage your students and academic records
+                        from one place.
+                    </p>
+                </div>
+
+                <a href="add-student.html" class="add-button">
+                    + Add New Student
+                </a>
+
+            </section>
+
+
+            <!-- STUDENT STATISTICS -->
+
+            <section class="stats-container">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">♙</div>
+
+                    <div>
+                        <p>Total Students</p>
+
+                        <h2 id="totalStudents">0</h2>
+
+                        <span>Registered students</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- STUDENT RECORDS -->
+
+            <section class="records-section" id="students">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Student Records</h2>
+
+                        <p>
+                            View and manage all registered student details.
+                        </p>
+                    </div>
+
+                    <a href="add-student.html" class="view-button">
+                        + Add Student
+                    </a>
+
+                </div>
+
+
+                <!-- SEARCH STUDENTS -->
+
+                <div class="search-container">
+
+                    <input
+                        type="text"
+                        id="searchStudent"
+                        placeholder="Search by name or roll number..."
+                        autocomplete="off"
+                    >
+
+                </div>
+
+
+                <!-- STUDENT TABLE -->
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+
+                            <tr>
+                                <th>Roll Number</th>
+                                <th>Student Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Department</th>
+                                <th>Year</th>
+                                <th>Marks</th>
+                                <th>Action</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="studentTableBody">
+
+                            <tr>
+                                <td colspan="8">
+                                    Loading student records...
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer>
+                © 2026 CampusCare | Student Management System
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
